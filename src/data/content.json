@@ -1,0 +1,31 @@
+{
+  "content": [
+    {
+      "type": "hero",
+      "value": {
+        "title": "TKTKTK something tickets",
+        "description": "TKTKTK some sort of description",
+        "byline": "By <b><a href=\"https://taylorfayjohnston.com/\">Taylor Johnston</a></b>",
+        "date": "Published July 2026",
+        "illustration": ""
+      }
+    },
+    {
+      "type": "text",
+      "value": "TKTKTKKTK"
+    },
+    {
+      "type": "subhed",
+      "value": {
+        "text": "This is a subheading"
+      }
+    },
+    {
+      "type": "methodology",
+      "value": {
+        "headline": "How I made this",
+        "text": []
+      }
+    }
+  ]
+}
